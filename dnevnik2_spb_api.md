@@ -18,6 +18,10 @@ params={"p_groups[]": "{group_id}"}
 # Все оценки
 https://dnevnik2.petersburgedu.ru/api/journal/estimate/table
 params={"p_educations[]": "{education_id}"}
+# Домашние задания
+https://dnevnik2.petersburgedu.ru/api/journal/lesson/list-by-education
+params={
+'p_educations[]': "{education_id}", "p_page": "1", "p_datetime_from": "20.04.2026 00:00:00", "p_datetime_to": "26.04.2026 23:59:59"}
 ```
 
 
